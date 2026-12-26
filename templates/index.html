@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YUKTRIX</title>
+<meta name="description" content="YUKTRIX designs and builds company websites and automation systems.">
+<link rel="icon" type="image/jpeg" href="{{ url_for('static', filename='images/logo-mark.jpg') }}">
+<link rel="apple-touch-icon" href="{{ url_for('static', filename='images/logo-mark.jpg') }}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/animations.css') }}">
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#home" aria-label="YUKTRIX home"><span class="mark" aria-hidden="true"><img src="{{ url_for('static', filename='images/logo-mark.jpg') }}" alt="" width="44" height="44"></span>YUKTRIX</a>
+    <nav aria-label="Main">
+      <a href="#home">Home</a><a href="#websites">Websites</a><a href="#automation">Automation</a><a href="#simulator">Live Demo</a><a href="#about">About</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
+      <!--
+        From Uiverse.io by abdullah-sameh - https://uiverse.io/abdullah-sameh/odd-fly-7
+        MIT License, Copyright (c) https://codepen.io/bullerb/pen/gMpxNZ, Galahhad (Galahad), abdullah-sameh (abdullah-sameh)
+      -->
+      <label class="bb8-toggle" title="Switch light or dark theme">
+        <input class="bb8-slider" id="theme" type="checkbox" aria-label="Dark theme">
+        <div class="bb8-switch" aria-hidden="true">
+          <div class="bb8-suns"></div>
+          <div class="bb8-moons">
+            <div class="bb8-star bb8-star-1"></div>
+            <div class="bb8-star bb8-star-2"></div>
+            <div class="bb8-star bb8-star-3"></div>
+            <div class="bb8-star bb8-star-4"></div>
+            <div class="bb8-star bb8-star-5"></div>
+            <div class="bb8-first-moon"></div>
+          </div>
+          <div class="bb8-sand"></div>
+          <div class="bb8-droid">
+            <div class="bb8-antennas">
+              <div class="bb8-antenna short"></div>
+              <div class="bb8-antenna long"></div>
+            </div>
+            <div class="bb8-head">
+              <div class="bb8-stripe one"></div>
+              <div class="bb8-stripe two"></div>
+              <div class="bb8-eyes">
+                <div class="bb8-eye one"></div>
+                <div class="bb8-eye two"></div>
+              </div>
+              <div class="bb8-stripe bb8-detail">
+                <div class="bb8-detail zero"></div>
+                <div class="bb8-detail zero"></div>
+                <div class="bb8-detail one"></div>
+                <div class="bb8-detail two"></div>
+                <div class="bb8-detail three"></div>
+                <div class="bb8-detail four"></div>
+                <div class="bb8-detail five"></div>
+                <div class="bb8-detail five"></div>
+              </div>
+              <div class="bb8-stripe three"></div>
+            </div>
+            <div class="bb8-ball">
+              <div class="bb8-lines one"></div>
+              <div class="bb8-lines two"></div>
+              <div class="bb8-ring one"></div>
+              <div class="bb8-ring two"></div>
+              <div class="bb8-ring three"></div>
+            </div>
+            <div class="bb8-shadow"></div>
+          </div>
+        </div>
+      </label>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+<!-- ============ HOME ============ -->
+<section class="page active" id="p-home" aria-label="Home">
+<div class="hero">
+    <div>
+      <p class="eyebrow">Websites and automation systems</p>
+      <h1>Your business, built to <em>run smoothly</em>.</h1>
+      <p class="sub">YUKTRIX designs and builds company websites, then connects the repetitive work behind them so it runs without anyone chasing it.</p>
+      <div class="cta"><a class="btn pri" href="#contact">Start a project</a><a class="btn" href="#automation">See how automation works</a></div>
+    </div>
+    <div class="card demo">
+      <h3>Try the switch</h3>
+      <p class="tag">Sample tasks. Flip each one to see the difference.</p>
+      <div class="well task" id="t1"><div><b>New enquiry arrives</b><small>Someone copies it into a sheet</small></div><button class="sw" role="switch" aria-checked="false" aria-label="Automate new enquiry"></button></div>
+      <div class="well task" id="t2"><div><b>Invoice is overdue</b><small>Someone remembers to follow up</small></div><button class="sw" role="switch" aria-checked="false" aria-label="Automate invoice reminder"></button></div>
+      <div class="well task" id="t3"><div><b>Monday sales report</b><small>Someone builds it by hand</small></div><button class="sw" role="switch" aria-checked="false" aria-label="Automate weekly report"></button></div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h2>Two services, one team</h2>
+    <p class="lead">Start with a site, start with automation, or have both planned together.</p>
+    <div class="grid2">
+      <div class="card svc">
+        <div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M8 21h8M12 18v3"/></svg></div>
+        <h3>Website design and development</h3>
+        <p class="muted">We design and build fast, clear company websites that explain what you do and make it easy to get in touch. Built to be edited by you, not only by us.</p>
+        <a class="btn" href="#websites">Explore websites</a>
+      </div>
+      <div class="card svc">
+        <div class="ico"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="12" r="2.5"/><circle cx="6" cy="18" r="2.5"/><path d="M8.3 7l7.4 4M8.3 17l7.4-4"/></svg></div>
+        <h3>Automation systems</h3>
+        <p class="muted">We design and build systems that connect the tools you already use, so leads, payments, messages and reports move on their own, with a person stepping in only where it matters.</p>
+        <a class="btn" href="#automation">Explore automation</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ LIVE AUTOMATION PIPELINE SIMULATOR ============ -->
+  <section class="sec sim-sec" id="simulator" aria-labelledby="sim-title">
+    <p class="eyebrow">Live automation demo</p>
+    <h2 id="sim-title">Watch a workflow run step by step</h2>
+    <p class="lead">Pick a scenario and hit Run to see how connected tools handle routine work automatically.</p>
+
+    <div class="sim-controls">
+      <div class="sim-tabs" role="group" aria-label="Automation scenarios">
+        <button class="sim-tab is-selected" type="button" data-scenario="lead" aria-pressed="true">Website Lead Capture</button>
+        <button class="sim-tab" type="button" data-scenario="booking" aria-pressed="false">Appointment Booking</button>
+        <button class="sim-tab" type="button" data-scenario="invoice" aria-pressed="false">Auto-Invoicing</button>
+      </div>
+      <div class="sim-actions">
+        <button class="btn pri sim-run" id="sim-run" type="button">▶ Run Live Flow</button>
+        <button class="btn sim-reset" id="sim-reset" type="button">Reset</button>
+      </div>
+    </div>
+
+    <div class="sim-meta">
+      <span class="sim-progress" id="sim-progress" aria-live="polite">Ready · 0 / 4 steps completed</span>
+    </div>
+
+    <div class="sim-pipeline" id="sim-pipeline" role="list" aria-label="Pipeline steps">
+      <article class="card sim-node" data-step="0" role="listitem">
+        <div class="sim-node-top">
+          <div class="ico sim-node-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4z"/></svg>
+          </div>
+          <span class="sim-badge" data-status>Idle</span>
+        </div>
+        <span class="sim-step-num">Step 01</span>
+        <h3>Form Submitted</h3>
+        <p class="muted">Visitor submits the website enquiry form with name, email, and project need.</p>
+      </article>
+
+      <div class="sim-conn" data-conn="0" aria-hidden="true"><span></span></div>
+
+      <article class="card sim-node" data-step="1" role="listitem">
+        <div class="sim-node-top">
+          <div class="ico sim-node-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 4v16"/></svg>
+          </div>
+          <span class="sim-badge" data-status>Idle</span>
+        </div>
+        <span class="sim-step-num">Step 02</span>
+        <h3>Saved to CRM / Sheet</h3>
+        <p class="muted">Details are validated, tagged by service, and logged as a new lead record.</p>
+      </article>
+
+      <div class="sim-conn" data-conn="1" aria-hidden="true"><span></span></div>
+
+      <article class="card sim-node" data-step="2" role="listitem">
+        <div class="sim-node-top">
+          <div class="ico sim-node-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/></svg>
+          </div>
+          <span class="sim-badge" data-status>Idle</span>
+        </div>
+        <span class="sim-step-num">Step 03</span>
+        <h3>Instant Reply Sent</h3>
+        <p class="muted">Customer immediately receives a polite confirmation email with next steps.</p>
+      </article>
+
+      <div class="sim-conn" data-conn="2" aria-hidden="true"><span></span></div>
+
+      <article class="card sim-node" data-step="3" role="listitem">
+        <div class="sim-node-top">
+          <div class="ico sim-node-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+          </div>
+          <span class="sim-badge" data-status>Idle</span>
+        </div>
+        <span class="sim-step-num">Step 04</span>
+        <h3>Team Alerted</h3>
+        <p class="muted">Your team gets an instant notification with the lead summary ready for follow-up.</p>
+      </article>
+    </div>
+
+    <div class="well sim-log-panel">
+      <div class="sim-log-head">
+        <div class="sim-log-title">
+          <span class="sim-log-dot" id="sim-log-dot" aria-hidden="true"></span>
+          <span>Execution Log</span>
+        </div>
+        <button class="sim-clear" id="sim-clear" type="button">Clear</button>
+      </div>
+      <div class="sim-log" id="sim-log" role="log" aria-live="polite" aria-relevant="additions">
+        <div class="sim-log-line is-muted">
+          <span class="sim-log-time">[ready]</span>
+          <span>Select a scenario and click "Run Live Flow" to watch the pipeline execute.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="sec">
+    <h2>How a project runs</h2>
+    <p class="lead">The same four steps for a website or an automation.</p>
+    <div class="grid2" style="gap:36px 48px">
+      <div class="step"><span class="num">1</span><div><h3>Listen</h3><p class="muted">We learn how your business works today and what you want to change.</p></div></div>
+      <div class="step"><span class="num">2</span><div><h3>Plan</h3><p class="muted">You get a short written plan with scope, pages or workflows, and timing.</p></div></div>
+      <div class="step"><span class="num">3</span><div><h3>Build</h3><p class="muted">We build in stages and show working results early, so you can steer.</p></div></div>
+      <div class="step"><span class="num">4</span><div><h3>Launch and support</h3><p class="muted">We go live, check that everything works, and stay available afterwards.</p></div></div>
+    </div>
+  </div>
+
+  <!-- ============ PRICING & PACKAGES ============ -->
+  <section class="sec price-sec" id="pricing" aria-labelledby="price-title">
+    <p class="eyebrow">Pricing &amp; packages</p>
+    <h2 id="price-title">Launch-friendly starting prices</h2>
+    <p class="lead">Transparent scopes built for growing businesses. Hover the deck to compare, then pick a package to pre-fill your enquiry.</p>
+
+    <!--
+      From Uiverse.io by codebykay101 - https://uiverse.io/codebykay101/ugly-lion-23
+      MIT License, Copyright (c) codebykay101 (CodeByKay)
+    -->
+    <div class="price-deck">
+      <article class="price-glass" data-text="Starter · Website" style="--r:-7;">
+        <div class="price-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M8 21h8M12 18v3"/></svg>
+        </div>
+        <h3>Starter Website</h3>
+        <div class="price-amount">
+          <span class="price-from">Starting from</span>
+          <strong>₹3,999</strong>
+        </div>
+        <p class="price-desc">Clean mobile-first website (up to 3 pages), fast load speed, basic SEO setup, direct WhatsApp &amp; enquiry form, and post-launch walkthrough.</p>
+        <a
+          class="btn price-cta js-pkg-select"
+          href="#contact"
+          data-service="Website"
+          data-package="Starter Website (starting from ₹3,999)"
+        >Choose Starter</a>
+      </article>
+
+      <article class="price-glass is-popular" data-text="★ Most Popular" style="--r:0;">
+        <span class="price-badge">Most Popular</span>
+        <div class="price-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 16.8l-6.2 4.5 2.4-7.4L2 9.4h7.6z"/></svg>
+        </div>
+        <h3>Complete Growth System</h3>
+        <div class="price-amount">
+          <span class="price-from">Starting from</span>
+          <strong>₹6,999</strong>
+        </div>
+        <p class="price-desc">Multi-page custom website plus automated lead-to-Google Sheets logging, instant email/WhatsApp auto-replies, team alerts, and 30 days of support.</p>
+        <a
+          class="btn pri price-cta js-pkg-select"
+          href="#contact"
+          data-service="Website and automation"
+          data-package="Complete Growth System (starting from ₹6,999)"
+        >Choose Growth</a>
+      </article>
+
+      <article class="price-glass" data-text="Automation" style="--r:7;">
+        <div class="price-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="12" r="2.5"/><circle cx="6" cy="18" r="2.5"/><path d="M8.3 7l7.4 4M8.3 17l7.4-4"/></svg>
+        </div>
+        <h3>Workflow Automation</h3>
+        <div class="price-amount">
+          <span class="price-from">Starting from</span>
+          <strong>₹2,999</strong>
+        </div>
+        <p class="price-desc">Automate your existing forms, spreadsheets, payment/appointment reminders, or daily reports with plain-language documentation.</p>
+        <a
+          class="btn price-cta js-pkg-select"
+          href="#contact"
+          data-service="Automation system"
+          data-package="Workflow Automation (starting from ₹2,999)"
+        >Choose Automation</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ INTEGRATIONS STRIP (TOOLS WE CONNECT) ============ -->
+  <section class="sec yk-int-sec" aria-labelledby="int-title">
+    <div class="yk-int-head">
+      <p class="eyebrow">Tools we connect</p>
+      <h2 id="int-title">Plugs directly into what you already use</h2>
+    </div>
+    <ul class="yk-int-strip" aria-label="Supported integrations">
+      <li class="yk-int-pill">
+        <span class="yk-int-ico" aria-hidden="true">
+          <svg viewBox="0 0 16 16" fill="currentColor">
+            <path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"/>
+          </svg>
+        </span>
+        <span>WhatsApp</span>
+      </li>
+      <li class="yk-int-pill">
+        <span class="yk-int-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="5" width="18" height="14" rx="2"/>
+            <path d="M3 7l9 6 9-6"/>
+          </svg>
+        </span>
+        <span>Gmail</span>
+      </li>
+      <li class="yk-int-pill">
+        <span class="yk-int-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="18" height="18" rx="2"/>
+            <path d="M3 9h18M3 15h18M9 3v18"/>
+          </svg>
+        </span>
+        <span>Google Sheets</span>
+      </li>
+      <li class="yk-int-pill">
+        <span class="yk-int-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="5" width="18" height="16" rx="2"/>
+            <path d="M16 3v4M8 3v4M3 10h18M8 14h.01M12 14h.01M16 14h.01"/>
+          </svg>
+        </span>
+        <span>Google Calendar</span>
+      </li>
+      <li class="yk-int-pill">
+        <span class="yk-int-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M13 2L4 14h7l-1 8 9-12h-7z"/>
+          </svg>
+        </span>
+        <span>Razorpay</span>
+      </li>
+      <li class="yk-int-pill">
+        <span class="yk-int-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="8 6 2 12 8 18"/>
+            <polyline points="16 6 22 12 16 18"/>
+            <line x1="14" y1="4" x2="10" y2="20"/>
+          </svg>
+        </span>
+        <span>Custom Python APIs</span>
+      </li>
+    </ul>
+  </section>
+
+  <!-- ============ INTERACTIVE FAQ ACCORDION ============ -->
+  <section class="sec yk-faq-sec" id="faq" aria-labelledby="faq-title">
+    <div class="yk-faq-head">
+      <p class="eyebrow">Frequently asked questions</p>
+      <h2 id="faq-title">Clear answers before you start</h2>
+      <p class="lead">Everything you need to know about timelines, pricing, and working with YUKTRIX.</p>
+    </div>
+
+    <div class="yk-faq-list" id="yk-faq-list">
+      <div class="card yk-faq-item">
+        <button class="yk-faq-trigger" type="button" aria-expanded="false" aria-controls="faq-a-1" id="faq-q-1">
+          <span>How long does it take to launch a website or automation?</span>
+          <span class="yk-faq-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+          </span>
+        </button>
+        <div class="yk-faq-panel" id="faq-a-1" role="region" aria-labelledby="faq-q-1">
+          <div class="yk-faq-panel-inner">
+            <p class="muted">Starter websites typically launch in 5–7 days, while complete website + automation systems take 7–12 days depending on complexity.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card yk-faq-item">
+        <button class="yk-faq-trigger" type="button" aria-expanded="false" aria-controls="faq-a-2" id="faq-q-2">
+          <span>Can you automate our existing website without rebuilding it?</span>
+          <span class="yk-faq-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+          </span>
+        </button>
+        <div class="yk-faq-panel" id="faq-a-2" role="region" aria-labelledby="faq-q-2">
+          <div class="yk-faq-panel-inner">
+            <p class="muted">Yes. We can connect your current website forms, WhatsApp, or spreadsheets to automated workflows without touching your existing design.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card yk-faq-item">
+        <button class="yk-faq-trigger" type="button" aria-expanded="false" aria-controls="faq-a-3" id="faq-q-3">
+          <span>Do I need technical or coding knowledge to run these systems?</span>
+          <span class="yk-faq-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+          </span>
+        </button>
+        <div class="yk-faq-panel" id="faq-a-3" role="region" aria-labelledby="faq-q-3">
+          <div class="yk-faq-panel-inner">
+            <p class="muted">Not at all. Everything runs automatically in the background, and we provide a simple walkthrough and plain-language documentation upon handover.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card yk-faq-item">
+        <button class="yk-faq-trigger" type="button" aria-expanded="false" aria-controls="faq-a-4" id="faq-q-4">
+          <span>Are there any hidden monthly charges?</span>
+          <span class="yk-faq-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+          </span>
+        </button>
+        <div class="yk-faq-panel" id="faq-a-4" role="region" aria-labelledby="faq-q-4">
+          <div class="yk-faq-panel-inner">
+            <p class="muted">No hidden fees from us. You pay a transparent one-time build fee, and we stick to free or low-cost tiers of tools like Google Sheets, Gmail, and WhatsApp wherever possible.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card yk-faq-item">
+        <button class="yk-faq-trigger" type="button" aria-expanded="false" aria-controls="faq-a-5" id="faq-q-5">
+          <span>What happens if I need changes or support after launch?</span>
+          <span class="yk-faq-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+          </span>
+        </button>
+        <div class="yk-faq-panel" id="faq-a-5" role="region" aria-labelledby="faq-q-5">
+          <div class="yk-faq-panel-inner">
+            <p class="muted">Every project includes post-launch support to ensure everything runs smoothly, and you can message us directly on WhatsApp (+91 88398 45530) anytime you want to add new features.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="yk-faq-actions">
+      <button class="btn pri" type="button" id="yk-faq-open-ai">Ask our AI assistant</button>
+      <a class="btn" href="#contact">Go to contact form</a>
+    </div>
+  </section>
+
+  <div class="sec"><div class="card band"><h2>Have a site or a process that needs fixing?</h2><a class="btn pri" href="#contact">Tell us about it</a></div></div>
+</section>
+
+<!-- ============ WEBSITES ============ -->
+<section class="page" id="p-websites" aria-label="Websites">
+<div class="ph"><p class="eyebrow">Website design and development</p><h1>A website that does its job.</h1><p>We build company websites that load quickly, read clearly on a phone, and lead visitors to one next step: contacting you.</p></div>
+
+  <div class="sec"><h2>What you get</h2><p class="lead">Every site is built for your content and your customers.</p>
+    <div class="grid3">
+      <div class="card feat"><div class="ico"><svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></div><h3>Responsive by default</h3><p class="muted">Designed for phones first, then scaled up to tablets and desktops.</p></div>
+      <div class="card feat"><div class="ico"><svg viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></div><h3>Quick to load</h3><p class="muted">Lean code and optimised images, so visitors are not left waiting.</p></div>
+      <div class="card feat"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></div><h3>Easy to find</h3><p class="muted">Clean structure and page titles that search engines can read.</p></div>
+      <div class="card feat"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/></svg></div><h3>Yours to edit</h3><p class="muted">Change text and images yourself, with a short walkthrough from us.</p></div>
+      <div class="card feat"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4z"/></svg></div><h3>Built to convert</h3><p class="muted">Clear calls to action and contact forms that reach you directly.</p></div>
+      <div class="card feat"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg></div><h3>Secure and supported</h3><p class="muted">HTTPS, backups and fixes after launch, so the site stays healthy.</p></div>
+    </div></div>
+
+  <div class="sec"><h2>Pages we usually build</h2><p class="lead">A typical company site, adjusted to what you need.</p>
+    <div class="card"><div class="pages"><span class="chip">Home</span><span class="chip">About</span><span class="chip">Services</span><span class="chip">Portfolio</span><span class="chip">Pricing</span><span class="chip">Blog</span><span class="chip">Contact</span></div></div></div>
+
+  <div class="sec"><div class="card band"><h2>Ready for a site you are proud to share?</h2><a class="btn pri" href="#contact">Request a website</a></div></div>
+</section>
+
+<!-- ============ AUTOMATION ============ -->
+<section class="page" id="p-automation" aria-label="Automation">
+<div class="ph"><p class="eyebrow">Automation systems</p><h1>Let the routine work run itself.</h1><p>We link your forms, inbox, spreadsheets, payments and messaging tools into workflows that handle the repetitive steps and flag what needs a person.</p></div>
+
+  <div class="sec"><h2>Workflows we build</h2><p class="lead">Examples of what a system can do. Yours is designed around how you work.</p>
+    <div class="ex">
+      <div class="card"><h3>Lead capture to follow-up</h3><div class="flow"><span class="node">Website form</span><span class="arrow">→</span><span class="node">Saved to CRM or sheet</span><span class="arrow">→</span><span class="node">Instant reply to the customer</span><span class="arrow">→</span><span class="node">Team alerted</span></div></div>
+      <div class="card"><h3>Invoicing and reminders</h3><div class="flow"><span class="node">Invoice sent</span><span class="arrow">→</span><span class="node">Due date tracked</span><span class="arrow">→</span><span class="node">Polite reminder sent</span><span class="arrow">→</span><span class="node">Marked paid</span></div></div>
+      <div class="card"><h3>Reports without the spreadsheet chase</h3><div class="flow"><span class="node">Data from your tools</span><span class="arrow">→</span><span class="node">Combined and cleaned</span><span class="arrow">→</span><span class="node">Report delivered on schedule</span></div></div>
+    </div></div>
+
+  <div class="sec"><h2>Why it pays off</h2>
+    <div class="grid2" style="margin-top:28px">
+      <div class="card"><ul class="ticks"><li>Fewer manual copy-and-paste errors</li><li>Faster replies to customers and leads</li><li>Your team spends time on work that needs judgement</li></ul></div>
+      <div class="card"><ul class="ticks"><li>Works with the tools you already use</li><li>Every workflow is documented in plain language</li><li>Monitoring and fixes after launch</li></ul></div>
+    </div></div>
+
+  <div class="sec"><div class="card band"><h2>Which task would you hand off first?</h2><a class="btn pri" href="#contact">Plan an automation</a></div></div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="page" id="p-about" aria-label="About">
+<div class="ph"><p class="eyebrow">About YUKTRIX</p><h1>A small team with a practical mindset.</h1><p>We started YUKTRIX to give growing businesses two things they often lack: a website that represents them well and systems that take routine work off their plate.</p></div>
+
+  <div class="sec"><div class="card name"><span class="deva" lang="hi" aria-hidden="true">युक्ति</span><div class="meaning"><h3>Where the name comes from</h3><p class="muted">Yukti is a Sanskrit and Hindi word for a clever method or a smart solution. That is the standard we hold ourselves to: find the simplest approach that works, then build it well.</p></div></div></div>
+
+  <div class="sec"><h2>How we work</h2>
+    <div class="grid3" style="margin-top:28px">
+      <div class="card val"><div class="num" style="margin-bottom:18px">1</div><h3>Plain language</h3><p class="muted">No jargon in proposals, plans or updates. You always know what is happening and why.</p></div>
+      <div class="card val"><div class="num" style="margin-bottom:18px">2</div><h3>Simple first</h3><p class="muted">We pick the lightest solution that solves the problem and add complexity only when it earns its place.</p></div>
+      <div class="card val"><div class="num" style="margin-bottom:18px">3</div><h3>Built to last</h3><p class="muted">Clean, documented work that you or another developer can understand and change later.</p></div>
+    </div></div>
+
+  <div class="sec"><div class="card band"><h2>Let us see if we are a good fit.</h2><a class="btn pri" href="#contact">Get in touch</a></div></div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="page" id="p-contact" aria-label="Contact">
+<div class="ph"><p class="eyebrow">Contact</p><h1>Tell us what you need.</h1><p>A few lines is enough. We will reply with questions or a suggested next step.</p></div>
+  <div class="sec cgrid" style="margin-top:44px">
+    <div class="card">
+      <form id="enq" novalidate>
+        <div><label class="l" for="name">Your name</label><input class="in" id="name" type="text" placeholder="Full name" autocomplete="name"></div>
+        <div><label class="l" for="email">Email</label><input class="in" id="email" type="email" placeholder="you@company.com" autocomplete="email"></div>
+        <div>
+          <span class="l" style="display:block;font-weight:700;font-size:.92rem;margin-bottom:8px" id="svc-l">Service</span>
+          <!--
+            From Uiverse.io by byllzz - https://uiverse.io/byllzz/little-wombat-0
+            MIT License, Copyright (c) byllzz (Bilal Malik)
+          -->
+          <div class="wheel-selector">
+            <div class="wheel-hint" aria-hidden="true">TAP TO SPIN</div>
+            <div class="wheel-radio" role="radiogroup" aria-labelledby="svc-l">
+              <label for="s-auto" class="wheel-next" id="wheel-next-1" aria-hidden="true"></label>
+              <label for="s-both" class="wheel-next" id="wheel-next-2" aria-hidden="true"></label>
+              <label for="s-web" class="wheel-next" id="wheel-next-3" aria-hidden="true"></label>
+
+              <div class="wheel-glass" aria-hidden="true"></div>
+
+              <input value="Website" name="svc" id="s-web" type="radio" checked>
+              <label class="wheel-label" for="s-web" style="--angle: -30deg">
+                <span class="wheel-num">01</span>
+                <span class="wheel-text">Website</span>
+              </label>
+
+              <input value="Automation system" name="svc" id="s-auto" type="radio">
+              <label class="wheel-label" for="s-auto" style="--angle: 0deg">
+                <span class="wheel-num">02</span>
+                <span class="wheel-text">Automation</span>
+              </label>
+
+              <input value="Website and automation" name="svc" id="s-both" type="radio">
+              <label class="wheel-label" for="s-both" style="--angle: 30deg">
+                <span class="wheel-num">03</span>
+                <span class="wheel-text">Both</span>
+              </label>
+            </div>
+          </div>
+        </div>
+        <div><label class="l" for="msg">What are you looking to do?</label><textarea class="in" id="msg" placeholder="A short description of your business and what you want to improve"></textarea></div>
+        <div><button class="btn pri" type="submit">Send enquiry</button></div>
+      </form>
+      <div class="well out" id="out" role="status" aria-live="polite"><p id="outtxt"></p></div>
+    </div>
+    <div class="contact-side">
+      <div class="card info">
+        <p><b>Email</b><a href="mailto:hello.yuktrix@gmail.com">hello.yuktrix@gmail.com</a></p>
+        <p><b>Services</b>Website design and development<br>Automation systems</p>
+        <p><b>Reply time</b>Within two working days</p>
+      </div>
+
+      <!--
+        From Uiverse.io by vinodjangid07 - https://uiverse.io/vinodjangid07/bitter-eagle-34
+        MIT License, Copyright (c) Smit-Prajapati, Smit-Prajapati (Smit Prajapati), vinodjangid07 (Vinod Jangid)
+      -->
+      <div class="social-card" aria-label="Connect with YUKTRIX on social media">
+        <div class="sc-bg" aria-hidden="true"></div>
+        <div class="sc-title" aria-hidden="true">Socials</div>
+
+        <a href="https://www.instagram.com/yuktrix__official/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="sc-box sc-box1">
+          <span class="sc-icon" aria-hidden="true">
+            <svg viewBox="0 0 30 30" xmlns="http://www.w3.org/2000/svg" class="sc-svg">
+              <path d="M 9.9980469 3 C 6.1390469 3 3 6.1419531 3 10.001953 L 3 20.001953 C 3 23.860953 6.1419531 27 10.001953 27 L 20.001953 27 C 23.860953 27 27 23.858047 27 19.998047 L 27 9.9980469 C 27 6.1390469 23.858047 3 19.998047 3 L 9.9980469 3 z M 22 7 C 22.552 7 23 7.448 23 8 C 23 8.552 22.552 9 22 9 C 21.448 9 21 8.552 21 8 C 21 7.448 21.448 7 22 7 z M 15 9 C 18.309 9 21 11.691 21 15 C 21 18.309 18.309 21 15 21 C 11.691 21 9 18.309 9 15 C 9 11.691 11.691 9 15 9 z M 15 11 A 4 4 0 0 0 11 15 A 4 4 0 0 0 15 19 A 4 4 0 0 0 19 15 A 4 4 0 0 0 15 11 z"></path>
+            </svg>
+          </span>
+        </a>
+
+        <a href="https://wa.me/918839845530?text=Hi%20YUKTRIX%2C%20I%20would%20like%20to%20enquire%20about%20your%20website%20and%20automation%20services." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="sc-box sc-box2">
+          <span class="sc-icon" aria-hidden="true">
+            <svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" class="sc-svg">
+              <path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"></path>
+            </svg>
+          </span>
+        </a>
+
+        <a href="mailto:hello.yuktrix@gmail.com" aria-label="Email YUKTRIX" class="sc-box sc-box3">
+          <span class="sc-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" class="sc-svg">
+              <path d="M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zm0 2v.4l8 5.2 8-5.2V7H4zm16 10V9.7l-7.45 4.84a1 1 0 0 1-1.1 0L4 9.7V17h16z"></path>
+            </svg>
+          </span>
+        </a>
+
+        <a href="https://github.com/namanmandoriya87-ship-it" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="sc-box sc-box4">
+          <span class="sc-icon" aria-hidden="true">
+            <svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" class="sc-svg">
+              <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"></path>
+            </svg>
+          </span>
+        </a>
+
+        <a href="https://www.linkedin.com/in/naman-mandoria-557562356" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="sc-box sc-box5">
+          <span class="sc-icon" aria-hidden="true">
+            <svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" class="sc-svg">
+              <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"></path>
+            </svg>
+          </span>
+        </a>
+
+        <div class="sc-box sc-box6" aria-hidden="true"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© 2026 YUKTRIX. Websites and automation systems.</span>
+    <!--
+      From Uiverse.io by wilsondesouza - https://uiverse.io/wilsondesouza/brave-earwig-75
+      MIT License, Copyright (c) PriyanshuGupta28 (Priyanshu Gupta), wilsondesouza (Wilson Souza)
+    -->
+    <ul class="social-links" aria-label="Social links">
+      <li class="social-item">
+        <a
+          href="https://www.linkedin.com/in/naman-mandoria-557562356"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="LinkedIn"
+          data-social="linkedin"
+        >
+          <div class="social-filled" aria-hidden="true"></div>
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="16"
+            height="16"
+            fill="currentColor"
+            class="bi bi-linkedin"
+            viewBox="0 0 16 16"
+            aria-hidden="true"
+          >
+            <path
+              d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"
+              fill="currentColor"
+            ></path>
+          </svg>
+        </a>
+        <div class="social-tooltip" aria-hidden="true">LinkedIn</div>
+      </li>
+      <li class="social-item">
+        <a
+          href="https://github.com/namanmandoriya87-ship-it"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="GitHub"
+          data-social="github"
+        >
+          <div class="social-filled" aria-hidden="true"></div>
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="16"
+            height="16"
+            fill="currentColor"
+            class="bi bi-github"
+            viewBox="0 0 16 16"
+            aria-hidden="true"
+          >
+            <path
+              d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"
+              fill="currentColor"
+            ></path>
+          </svg>
+        </a>
+        <div class="social-tooltip" aria-hidden="true">GitHub</div>
+      </li>
+      <li class="social-item">
+        <a
+          href="https://www.instagram.com/yuktrix__official/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Instagram"
+          data-social="instagram"
+        >
+          <div class="social-filled" aria-hidden="true"></div>
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="16"
+            height="16"
+            fill="currentColor"
+            class="bi bi-instagram"
+            viewBox="0 0 16 16"
+            aria-hidden="true"
+          >
+            <path
+              d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"
+              fill="currentColor"
+            ></path>
+          </svg>
+        </a>
+        <div class="social-tooltip" aria-hidden="true">Instagram</div>
+      </li>
+      <li class="social-item">
+        <a
+          href="https://wa.me/918839845530?text=Hi%20YUKTRIX%2C%20I%20would%20like%20to%20enquire%20about%20your%20website%20and%20automation%20services."
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="WhatsApp"
+          data-social="whatsapp"
+        >
+          <div class="social-filled" aria-hidden="true"></div>
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="16"
+            height="16"
+            fill="currentColor"
+            class="bi bi-whatsapp"
+            viewBox="0 0 16 16"
+            aria-hidden="true"
+          >
+            <path
+              d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"
+              fill="currentColor"
+            ></path>
+          </svg>
+        </a>
+        <div class="social-tooltip" aria-hidden="true">WhatsApp</div>
+      </li>
+    </ul>
+    <!--
+      From Uiverse.io by neerajbaniwal - https://uiverse.io/neerajbaniwal/gentle-turkey-54
+      MIT License, Copyright (c) neerajbaniwal (Neeraj)
+    -->
+    <a class="env-tooltip" href="mailto:hello.yuktrix@gmail.com" aria-label="Email YUKTRIX at hello.yuktrix@gmail.com">
+      <span class="env-note" aria-hidden="true">hello.yuktrix<br>@gmail.com</span>
+      <span class="env-symbol" aria-hidden="true">@</span>
+    </a>
+    <nav aria-label="Footer"><a href="#home">Home</a><a href="#websites">Websites</a><a href="#automation">Automation</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  </div>
+</footer>
+
+<!-- ============ AI FAQ & ENQUIRY ASSISTANT ============ -->
+<div class="yk-ai" id="yk-ai">
+  <section class="yk-ai-panel" id="yk-ai-panel" role="dialog" aria-modal="false" aria-labelledby="yk-ai-title" hidden>
+    <header class="yk-ai-head">
+      <div class="yk-ai-id">
+        <span class="yk-ai-avatar" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/>
+            <path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8L19 16z"/>
+          </svg>
+        </span>
+        <div>
+          <h2 id="yk-ai-title">YUKTRIX Assistant</h2>
+          <p class="yk-ai-status" id="yk-ai-status"><span class="yk-ai-dot" aria-hidden="true"></span>Instant FAQ &amp; Enquiry</p>
+        </div>
+      </div>
+      <div class="yk-ai-head-actions">
+        <button class="yk-ai-icon-btn" id="yk-ai-reset" type="button" title="Start new chat" aria-label="Start new chat">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 12a9 9 0 1 0 3-6.7L3 8"/>
+            <path d="M3 3v5h5"/>
+          </svg>
+        </button>
+        <button class="yk-ai-icon-btn" id="yk-ai-close" type="button" title="Close assistant" aria-label="Close assistant">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6L6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <div class="yk-ai-body" id="yk-ai-messages" role="log" aria-live="polite" aria-relevant="additions"></div>
+
+    <div class="yk-ai-chips" id="yk-ai-chips" aria-label="Suggested questions"></div>
+
+    <form class="yk-ai-enquiry" id="yk-ai-enquiry" hidden novalidate>
+      <div class="yk-ai-enq-head">
+        <strong>Quick enquiry</strong>
+        <button class="yk-ai-link-btn" id="yk-ai-enq-cancel" type="button">Cancel</button>
+      </div>
+      <input class="yk-ai-in" id="yk-ai-name" name="name" type="text" placeholder="Your name" autocomplete="name" aria-label="Your name">
+      <input class="yk-ai-in" id="yk-ai-email" name="email" type="email" placeholder="you@company.com" autocomplete="email" aria-label="Email">
+      <select class="yk-ai-in" id="yk-ai-service" name="service" aria-label="Service">
+        <option value="Website">Website</option>
+        <option value="Automation system">Automation system</option>
+        <option value="Website and automation">Website and automation</option>
+      </select>
+      <textarea class="yk-ai-in yk-ai-ta" id="yk-ai-enq-msg" name="message" placeholder="Briefly describe what you need"></textarea>
+      <p class="yk-ai-enq-err" id="yk-ai-enq-err" role="alert" hidden></p>
+      <button class="btn pri yk-ai-enq-submit" id="yk-ai-enq-submit" type="submit">Send enquiry</button>
+    </form>
+
+    <div class="yk-ai-foot">
+      <form class="yk-ai-form" id="yk-ai-form" autocomplete="off">
+        <input class="yk-ai-input" id="yk-ai-input" type="text" maxlength="1000" placeholder="Ask a question or start an enquiry..." aria-label="Ask YUKTRIX assistant">
+        <button class="yk-ai-send" id="yk-ai-send" type="submit" aria-label="Send message">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 2L11 13"/>
+            <path d="M22 2l-7 20-4-9-9-4 20-7z"/>
+          </svg>
+        </button>
+      </form>
+      <div class="yk-ai-subbar">
+        <button class="yk-ai-link-btn" id="yk-ai-enq-open" type="button">Send enquiry</button>
+        <a href="https://wa.me/918839845530?text=Hi%20YUKTRIX%2C%20I%20would%20like%20to%20enquire%20about%20your%20website%20and%20automation%20services." target="_blank" rel="noopener noreferrer">WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!--
+    From Uiverse.io by barisdogansutcu - https://uiverse.io/barisdogansutcu/big-moose-69
+    MIT License, Copyright (c) barisdogansutcu (Barış Doğan Sütçü)
+  -->
+  <button class="yk-ai-btn" id="yk-ai-fab" type="button" aria-expanded="false" aria-controls="yk-ai-panel" aria-label="Open YUKTRIX AI assistant">
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 36 36"
+      width="36px"
+      height="36px"
+      aria-hidden="true"
+    >
+      <rect width="36" height="36" x="0" y="0" fill="#fdd835"></rect>
+      <path
+        fill="#e53935"
+        d="M38.67,42H11.52C11.27,40.62,11,38.57,11,36c0-5,0-11,0-11s1.44-7.39,3.22-9.59 c1.67-2.06,2.76-3.48,6.78-4.41c3-0.7,7.13-0.23,9,1c2.15,1.42,3.37,6.67,3.81,11.29c1.49-0.3,5.21,0.2,5.5,1.28 C40.89,30.29,39.48,38.31,38.67,42z"
+      ></path>
+      <path
+        fill="#b71c1c"
+        d="M39.02,42H11.99c-0.22-2.67-0.48-7.05-0.49-12.72c0.83,4.18,1.63,9.59,6.98,9.79 c3.48,0.12,8.27,0.55,9.83-2.45c1.57-3,3.72-8.95,3.51-15.62c-0.19-5.84-1.75-8.2-2.13-8.7c0.59,0.66,3.74,4.49,4.01,11.7 c0.03,0.83,0.06,1.72,0.08,2.66c4.21-0.15,5.93,1.5,6.07,2.35C40.68,33.85,39.8,38.9,39.02,42z"
+      ></path>
+      <path
+        fill="#212121"
+        d="M35,27.17c0,3.67-0.28,11.2-0.42,14.83h-2C32.72,38.42,33,30.83,33,27.17 c0-5.54-1.46-12.65-3.55-14.02c-1.65-1.08-5.49-1.48-8.23-0.85c-3.62,0.83-4.57,1.99-6.14,3.92L15,16.32 c-1.31,1.6-2.59,6.92-3,8.96v10.8c0,2.58,0.28,4.61,0.54,5.92H10.5c-0.25-1.41-0.5-3.42-0.5-5.92l0.02-11.09 c0.15-0.77,1.55-7.63,3.43-9.94l0.08-0.09c1.65-2.03,2.96-3.63,7.25-4.61c3.28-0.76,7.67-0.25,9.77,1.13 C33.79,13.6,35,22.23,35,27.17z"
+      ></path>
+      <path
+        fill="#01579b"
+        d="M17.165,17.283c5.217-0.055,9.391,0.283,9,6.011c-0.391,5.728-8.478,5.533-9.391,5.337 c-0.913-0.196-7.826-0.043-7.696-5.337C9.209,18,13.645,17.32,17.165,17.283z"
+      ></path>
+      <path
+        fill="#212121"
+        d="M40.739,37.38c-0.28,1.99-0.69,3.53-1.22,4.62h-2.43c0.25-0.19,1.13-1.11,1.67-4.9 c0.57-4-0.23-11.79-0.93-12.78c-0.4-0.4-2.63-0.8-4.37-0.89l0.1-1.99c1.04,0.05,4.53,0.31,5.71,1.49 C40.689,24.36,41.289,33.53,40.739,37.38z"
+      ></path>
+      <path
+        fill="#81d4fa"
+        d="M10.154,20.201c0.261,2.059-0.196,3.351,2.543,3.546s8.076,1.022,9.402-0.554 c1.326-1.576,1.75-4.365-0.891-5.267C19.336,17.287,12.959,16.251,10.154,20.201z"
+      ></path>
+      <path
+        fill="#212121"
+        d="M17.615,29.677c-0.502,0-0.873-0.03-1.052-0.069c-0.086-0.019-0.236-0.035-0.434-0.06 c-5.344-0.679-8.053-2.784-8.052-6.255c0.001-2.698,1.17-7.238,8.986-7.32l0.181-0.002c3.444-0.038,6.414-0.068,8.272,1.818 c1.173,1.191,1.712,3,1.647,5.53c-0.044,1.688-0.785,3.147-2.144,4.217C22.785,29.296,19.388,29.677,17.615,29.677z M17.086,17.973 c-7.006,0.074-7.008,4.023-7.008,5.321c-0.001,3.109,3.598,3.926,6.305,4.27c0.273,0.035,0.48,0.063,0.601,0.089 c0.563,0.101,4.68,0.035,6.855-1.732c0.865-0.702,1.299-1.57,1.326-2.653c0.051-1.958-0.301-3.291-1.073-4.075 c-1.262-1.281-3.834-1.255-6.825-1.222L17.086,17.973z"
+      ></path>
+      <path
+        fill="#e1f5fe"
+        d="M15.078,19.043c1.957-0.326,5.122-0.529,4.435,1.304c-0.489,1.304-7.185,2.185-7.185,0.652 C12.328,19.467,15.078,19.043,15.078,19.043z"
+      ></path>
+    </svg>
+    <span class="yk-ai-btn-hover" aria-hidden="true">now!</span>
+    <span class="yk-ai-btn-label" aria-hidden="true">ask ai</span>
+  </button>
+</div>
+
+<script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

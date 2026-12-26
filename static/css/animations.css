@@ -1,0 +1,96 @@
+/* Motion: one page-entry sequence, soft hover lifts, a breathing logo, and arrows that point the way. */
+@keyframes pgIn{from{opacity:0}to{opacity:1}}
+@keyframes rise{from{opacity:0;transform:translateY(22px) scale(.98)}to{opacity:1;transform:none}}
+@keyframes breathe{0%,100%{box-shadow:var(--up-s)}50%{box-shadow:var(--down)}}
+@keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(6px)}}
+@keyframes pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes ring{0%{box-shadow:var(--down),0 0 0 0 var(--acc)}100%{box-shadow:var(--down),0 0 0 12px transparent}}
+@keyframes drift{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes shine{0%,60%{background-position:100% 0}100%{background-position:-100% 0}}
+.page.active{animation:pgIn .4s ease both}
+.page.active .eyebrow,.page.active h1,.page.active .sub,.page.active .cta,.page.active .ph p{animation:rise .7s cubic-bezier(.2,.7,.2,1) backwards}
+.page.active h1{animation-delay:.08s}.page.active .sub,.page.active .ph p:not(.eyebrow){animation-delay:.18s}.page.active .cta{animation-delay:.28s}
+.page.active .card,.page.active .step{animation:rise .7s cubic-bezier(.2,.7,.2,1) backwards;animation-delay:.2s}
+.grid2>:nth-child(2),.grid3>:nth-child(2),.ex>:nth-child(2),.hero+.sec .step:nth-child(2){animation-delay:.3s!important}
+.grid3>:nth-child(3),.grid2>:nth-child(3),.ex>:nth-child(3){animation-delay:.4s!important}
+.grid3>:nth-child(4),.grid2>:nth-child(4){animation-delay:.5s!important}
+.grid3>:nth-child(5){animation-delay:.6s!important}.grid3>:nth-child(6){animation-delay:.7s!important}
+.card{transition:transform .3s cubic-bezier(.2,.7,.2,1),box-shadow .3s}
+.card:hover{transform:translateY(-5px);box-shadow:12px 12px 26px var(--sd),-12px -12px 26px var(--sl)}
+.demo:hover{transform:none}
+.btn:hover{transform:translateY(-2px)}.btn{transition:box-shadow .15s,transform .2s}
+.chip{transition:transform .2s,box-shadow .2s}.chip:hover{transform:translateY(-3px);box-shadow:6px 6px 12px var(--sd),-6px -6px 12px var(--sl)}
+.mark{animation:breathe 4.5s ease-in-out infinite}
+.arrow{display:inline-block;animation:nudge 1.8s ease-in-out infinite}.flow .arrow:nth-of-type(2){animation-delay:.3s}.flow .arrow:nth-of-type(3){animation-delay:.6s}
+.num{animation:pop .5s cubic-bezier(.3,1.5,.5,1) backwards;animation-delay:.45s}
+.deva{display:inline-block;animation:drift 5s ease-in-out infinite}
+.task.on .sw{animation:ring .6s ease-out}
+.sw::after{transition:transform .3s cubic-bezier(.3,1.4,.5,1),background .25s}
+.hero h1 em{background:linear-gradient(100deg,var(--acc) 40%,var(--ink) 50%,var(--acc) 60%) 0 0/250% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:shine 5s ease-in-out 1.2s infinite}
+nav a{transition:box-shadow .25s,color .25s,transform .2s}nav a:hover{transform:translateY(-2px)}
+
+/* Live Automation Pipeline Simulator motion */
+@keyframes simNodePulse {
+  0%, 100% {
+    box-shadow: var(--up), 0 0 0 0 var(--acc);
+  }
+  50% {
+    box-shadow: 10px 10px 24px var(--sd), -10px -10px 24px var(--sl), 0 0 0 7px rgba(10, 116, 104, 0.18);
+  }
+}
+
+@keyframes simNodePulseDark {
+  0%, 100% {
+    box-shadow: var(--up), 0 0 0 0 var(--acc);
+  }
+  50% {
+    box-shadow: 10px 10px 24px var(--sd), -10px -10px 24px var(--sl), 0 0 0 7px rgba(63, 208, 189, 0.24);
+  }
+}
+
+@keyframes simDotBlink {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.4;
+    transform: scale(0.8);
+  }
+}
+
+@keyframes simLogIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.sim-node.is-active {
+  animation: simNodePulse 1.15s ease-in-out infinite;
+}
+
+:root[data-theme="dark"] .sim-node.is-active {
+  animation-name: simNodePulseDark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .sim-node.is-active {
+    animation-name: simNodePulseDark;
+  }
+}
+
+.sim-node.is-active .sim-badge::before,
+.sim-log-dot.is-running {
+  animation: simDotBlink 0.9s ease-in-out infinite;
+}
+
+.sim-log-line {
+  animation: simLogIn 0.25s ease both;
+}
+
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
