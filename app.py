@@ -12,8 +12,12 @@ from pathlib import Path
 from flask import Flask, jsonify, render_template, request
 
 BASE_DIR = Path(__file__).resolve().parent
-DATA_FILE = BASE_DIR / "data" / "enquiries.jsonl"
-DATA_FILE.parent.mkdir(exist_ok=True)
+DATA_DIR = Path("/tmp/yuktrix-data") if os.environ.get("VERCEL") else BASE_DIR / "data"
+DATA_FILE = DATA_DIR / "enquiries.jsonl"
+try:
+    DATA_DIR.mkdir(parents=True, exist_ok=True)
+except OSError:
+    pass
 
 
 def load_dotenv_file(path: Path) -> None:
@@ -38,7 +42,11 @@ load_dotenv_file(BASE_DIR / ".env")
 DEFAULT_NOTIFY_EMAIL = "hello.yuktrix@gmail.com"
 DEFAULT_SMTP_HOST = "smtp.gmail.com"
 
-app = Flask(__name__)
+app = Flask(
+    __name__,
+    template_folder=str(BASE_DIR / "templates"),
+    static_folder=str(BASE_DIR / "static"),
+)
 app.config["MAX_CONTENT_LENGTH"] = 32 * 1024  # reject oversized requests
 
 EMAIL_RE = re.compile(r"^[^@\s]+@[^@\s]+\.[^@\s]+$")
@@ -492,8 +500,12 @@ def save_enquiry(name: str, email: str, service: str, message: str, source: str 
         "tags": infer_tags(service, message),
         "message": message,
     }
-    with DATA_FILE.open("a", encoding="utf-8") as f:
-        f.write(json.dumps(enquiry, ensure_ascii=False) + "\n")
+    try:
+        DATA_DIR.mkdir(parents=True, exist_ok=True)
+        with DATA_FILE.open("a", encoding="utf-8") as f:
+            f.write(json.dumps(enquiry, ensure_ascii=False) + "\n")
+    except OSError as exc:
+        app.logger.warning("Local enquiry backup skipped: %s", exc)
 
     emailed = False
     try:
@@ -565,4 +577,6 @@ def contact():
 
 
 if __name__ == "__main__":
-    app.run(debug=True)
+    port = int(os.environ.get("PORT", "5000"))
+    debug = os.environ.get("FLASK_DEBUG", "false").lower() in ("1", "true", "yes")
+    app.run(host="0.0.0.0", port=port, debug=debug)
